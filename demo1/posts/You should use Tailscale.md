@@ -1,0 +1,5 @@
+# You should use Tailscale
+
+# 发布时间：Thu Nov 25 2021
+
+I recently installedTailscaleon myUmbrelnode, so I can access it remotely without going via Tor, because Tor isso slow. It’s one of the few services I’ve used that I can sayjust works. They also have a reasonablehobby tier.Tailscale and UmbrelSign upto TailscaleInstall Tailscaleon your Umbrel node, following the Linux instructions, and on your phone.Once set up, you can go about using various Umbrel apps remotely, replacingumbrel.localin your connection strings with the Tailscale IP for your node (e.g.100.123.300.4).I’ve tried this out withBlueWallet,FullyNoded, andZap, withgreat success!*(sidenote:Although@satsophonehas pointed out that Zap is effectively abandonware now thatStrikeis available.)Let me know if you run into any issues, and I’ll help out where I can.If you’re interested in reading more about Tailscale, checkoutHow I use tailscalebyStanislas.

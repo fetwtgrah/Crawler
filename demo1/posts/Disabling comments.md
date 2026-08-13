@@ -1,0 +1,5 @@
+# Disabling comments
+
+# 发布时间：Sat Mar 6 2021
+
+This is post number 3 in my100 Days To Offloadchallenge.View all postsorsubscribe via RSS.I’ve disabled comments, again.I was using Disqus comments, but removed them due to privacy concerns and to decrease load time, as Disqus was pulling in a lot of third party dependencies (see:Disqus, the dark commenting system).Then I switched toweb mentions, using Micro.blog as the source for them.I didn’t end up using Micro.blog much, so it wasn’t worth the $5 a month I was paying for it. That’s not to say it’s not a great platform, it just doesn’t work for me personally.Since then, I’ve seen some great improvements to web mentions, pulling them from sources like Mastodon or Twitter.Horst Gutmannhas a great post on supportingcomments via Mastodon, and maintainswebmentiond. If I were to set up web mentions again, I’d likely self-hostwebmentiondmyself.If you do happen to want to comment on one of my posts, feel free toopen an issue, or tocontact medirectly.

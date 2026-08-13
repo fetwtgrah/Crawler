@@ -1,0 +1,5 @@
+# Theme updates
+
+# 发布时间：Mon Nov 15 2021
+
+I’ve made a few changes to this blog’s theme over the last few weeks, and I thought it would be nice to summarise them in a post.Here’s what has changed:Add support forpost translations*(sidenote:You can see this in actionhere.)Remove the link to thegit SHA in the footer*(sidenote:I doubt anyone was using this, and it’s obsolete with a link to edit on GitHub.)Increase font sizeeverywhereUseNewsreaderfor body textUseLibre Franklinas the functional textUseBerkeley Monofor codePost metadata (date, tags, etc) now uses functional fontIncrease line-height and decrease site widthAdd an “Edit on GitHub” link to each postAddCreative Commons licenseI was inspired to make typography changes after readingKev’s post:What’s In A Font? Website Typography Best Practices.

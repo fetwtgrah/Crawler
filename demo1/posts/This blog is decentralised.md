@@ -1,0 +1,5 @@
+# This blog is decentralised
+
+# 发布时间：Sun Sep 12 2021
+
+This is post number 13 in my100 Days To Offloadchallenge.View all postsorsubscribe via RSS.This blog is now available on the Handshake blockchain viablog.hugomdand on the Ethereum Name Service (ENS) viahugomd.eth(orhugomd.eth.limoif you don’t have an ENS resolver).Why?I’ve seen a few people on Twitter sporting$name.ethhandles, and thought I would see how ENS has matured since I last looked into it. I’ve been an avid supporter of Handshake they released their airdrop, and have a few TLDs there already, why not check out an alternative and hedge my bets?I usedFleekto deploy to IPFS, which was almost as streamlined as Cloudflare Pages. You sign up, link your GitHub account and a repository, configure the builder you want to use, and you’re done.I ran into a few issues finding a Docker image that supportedhugoandopenring, but I foundone eventually.What are your thoughts on decentralised DNS? Let me know.

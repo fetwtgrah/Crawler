@@ -1,0 +1,5 @@
+# Rendering static Pleroma posts
+
+# 发布时间：Sat Mar 27 2021
+
+This is post number 6 in my100 Days To Offloadchallenge.View all postsorsubscribe via RSS.Following on fromyesterday’s post about static tweets, I’ve also added a shortcode for fetching posts directly from Pleroma1. You can check out the codehere.Unlikey for the Twitter shortcode, I don’t have to proxy requests, because the Pleroma API does not require authorisation for public posts, making the implementation much less convoluted.Check out the example below:I wrote about statically rendering tweets with Hugo (the static site generator).The tweets on my blog no longer use Twitter's oEmbed, but are rendered in at build time. When the page loads with a tweet in it, it's all static!https://hugo.md/post/render-tweets-statically/#100DaysToOffload— hugo (@uoya)March 26, 2021Pleromais an alternative to Mastodon, with a similar feature set, also usingActivityPub.↩︎

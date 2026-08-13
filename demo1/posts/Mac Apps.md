@@ -1,0 +1,5 @@
+# Mac Apps
+
+# 发布时间：Wed Dec 7 2016
+
+I have a pretty terrible habit of buying new appsveryfrequently. My friends can vouch for this. Following new purchases, they’re often inundated with messages from me about how ‘good’ an app is, and that they should go buy it ASAP, even if it’s not relevant to them at all.Recently, my friendTheobought a new Mac, and asked if I had any recommendations for him. I wrote up a list and sent it to him, but I thought I might publish it on here for my future reference, and to have something to direct people to.DevelopmentCloudMounterDropDashSequel ProTowerRobomongoSyntra SmallSketchMonodrawAtomPaw Rest ClientIconjarScreens VNCWritingUlyssesQuiverDay OneReadingSpilloReederProductivity2doTaskPaperFantastical 2Alfred 3aTextCommander ProUnclutterImage & VideoSquashPermuteMPVZoommySharingDropshareDroplrCloudAppDropzoneJumpshareUtilityMaxelDaisy DiskApp Cleaner1PasswordTypeetoMiscellaneousKeycastrAmphetamineGestimerMenubar StatsThe ClockBarsoomDegrees ProBackupArq BackupEmailAirmailSparkChat & SocialTextual for IRCTweetbotWindow ManagementSpectacleMagnetKWM

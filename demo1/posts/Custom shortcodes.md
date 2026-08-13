@@ -1,0 +1,5 @@
+# Custom shortcodes
+
+# 发布时间：Mon Mar 22 2021
+
+This is post number 4 in my100 Days To Offloadchallenge.View all postsorsubscribe via RSS.I’ve known aboutcustom shortcodes in Hugofor awhile, but I’ve never had the need to use them.Now that I’m taking part in 100DaysToOffload, it makes sense to create one, because it makes it less cumbersome to write posts. I only have to make changes toone fileto update copy across all of my related posts.The implementation is concise, you create a new HTML file inlayouts/shortcodes, for example:<!--100daystooffload.html-->This is post number {{ $.Page.Params.sequence }} in my [100 Days To Offload](https://100daystooffload.com/) challenge.[View all posts](/tags/100daystooffload/) or [subscribe via RSS](/tags/100daystooffload/index.xml).---Then you can refer to the shortcode in your posts using the filename excluding the extension:{{% 100daystooffload %}}The reference to$.Page.Params.sequenceis replaced with thesequencevariable defined in thefrontmatterfor the post. For each new post I write, I manually set thesequenceaccordingly. This post, for instance, is number 4.
