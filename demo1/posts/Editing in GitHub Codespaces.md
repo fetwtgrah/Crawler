@@ -2,4 +2,23 @@
 
 # 发布时间：Sat Feb 6 2021
 
-This is post number 2 in my100 Days To Offloadchallenge.View all postsorsubscribe via RSS.I wrote this post inGitHub Codespaces, which looks like Visual Studio Code but in the browser (it even supports Vim mode!).You can set up a new Codespace by logging into GitHub and navigatinghere, then creating a new codespace for your repository.In my case, I chose my blog repository:hugomd/blog. GitHub spun up a new codespace for me, withhugoversion 0.76.3, which is pretty new. It also includesdockerand other helpful tools by default.Once you start runninghugo serve, you will be prompted to forward port1313(the defaulthugoport). Unfortunately, this means that when you load up your blog, it will load without any resources, because all requests will be routed tolocalhost:1313by default, rather than to the codespace.Thankfully, there’s an easy fix to this:hugo serve --baseUrl=/ --appendPort=falseThe above command overrides thebaseUrlfromconfig.toml, which ishttps://hugo.md/inmy config. The last part is key, it avoids appending the port,1313to thebaseUrl.Now you can browse to the link (*.apps.codespaces.githubusercontent.com) that was forwarded, and yourhugoblog should load up with all its resources!
+This is post number 2 in my [100 Days To Offload](https://100daystooffload.com/) challenge.
+[View all posts](../../tags/100daystooffload/) or [subscribe via RSS](../../tags/100daystooffload/index.xml).
+
+I wrote this post in [GitHub Codespaces](https://github.com/features/codespaces), which looks like Visual Studio Code but in the browser (it even supports Vim mode!).
+
+You can set up a new Codespace by logging into GitHub and navigating [here](https://github.com/codespaces), then creating a new codespace for your repository.
+
+In my case, I chose my blog repository: [`hugomd/blog`](https://github.com/hugomd/blog). GitHub spun up a new codespace for me, with `hugo` version 0.76.3, which is pretty new. It also includes `docker` and other helpful tools by default.
+
+Once you start running `hugo serve`, you will be prompted to forward port `1313` (the default `hugo` port). Unfortunately, this means that when you load up your blog, it will load without any resources, because all requests will be routed to `localhost:1313` by default, rather than to the codespace.
+
+Thankfully, there’s an easy fix to this:
+
+```
+hugo serve --baseUrl=/ --appendPort=false
+```
+
+The above command overrides the `baseUrl` from `config.toml`, which is `https://hugo.md/` in [my config](https://github.com/hugomd/blog/blob/develop/config.toml#L2). The last part is key, it avoids appending the port, `1313` to the `baseUrl`.
+
+Now you can browse to the link (`*.apps.codespaces.githubusercontent.com`) that was forwarded, and your `hugo` blog should load up with all its resources!

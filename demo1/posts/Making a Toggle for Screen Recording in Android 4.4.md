@@ -2,4 +2,23 @@
 
 # 发布时间：Sat Nov 2 2013
 
-Last night I made a blog post on how to screen record. This morning, I decided to make toggles with Tasker so that I could do it all from my phone easily, without a computer.InstallTasker.InstallBusyBox.Copythis fileto /sdcard/ with ADB;./adb push screen.sh /sdcard/screen.shNext you can use./adb shellto get into your phone’s terminal.Typesu, a super user prompt should appear on your phone, grant permissions.Typecd /sdcard/followed bymkdir screensand thenchmod 777 screen.sh(not that I used 777 because it’s on my phone and no one else has access, it’s not normally a good idea).Now open up Tasker, go to the Tasks tab, hit the + button at the bottom right, create a ‘Start’ task. Tap the ‘Start’ task, then hit the + down the bottom, then Script and then Run Shell.Toggle ‘Use Root’ and set this command:sh /sdcard/screen.shNow create another task with the same parameters, with the name ‘End’.Set this shell command:kill -2 $(pidof screenrecord)Now you can go to your homescreen, create a new Tasker wiget, select Start and End. (Note: you’ll have to set an application icon for each of the tasks, this can be done by editing the task and tapping the button on the bottom right).Your screen recordings will be saved under /sdcard/screens with the filename screen_TIMESTAMP.mp4 (where timestamp is a simpledate +%scommand). You can now upload them over USB or via something like Dropbox.I took the liberty of uploading an example video.
+Last night I made a blog post on how to screen record. This morning, I decided to make toggles with Tasker so that I could do it all from my phone easily, without a computer.
+
+1. Install [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm).
+2. Install [BusyBox](https://play.google.com/store/apps/details?id=stericson.busybox).
+3. Copy [this file](http://i.hugo.sx/UauN/download/screen.sh) to /sdcard/ with ADB;
+
+   ```
+    ./adb push screen.sh /sdcard/screen.sh
+   ```
+4. Next you can use `./adb shell` to get into your phone’s terminal.
+5. Type `su`, a super user prompt should appear on your phone, grant permissions.
+6. Type `cd /sdcard/` followed by `mkdir screens` and then `chmod 777 screen.sh` (not that I used 777 because it’s on my phone and no one else has access, it’s not normally a good idea).
+7. Now open up Tasker, go to the Tasks tab, hit the + button at the bottom right, create a ‘Start’ task. Tap the ‘Start’ task, then hit the + down the bottom, then Script and then Run Shell.
+8. Toggle ‘Use Root’ and set this command: `sh /sdcard/screen.sh`
+9. Now create another task with the same parameters, with the name ‘End’.
+10. Set this shell command: `kill -2 $(pidof screenrecord)`
+11. Now you can go to your homescreen, create a new Tasker wiget, select Start and End. (Note: you’ll have to set an application icon for each of the tasks, this can be done by editing the task and tapping the button on the bottom right).
+12. Your screen recordings will be saved under /sdcard/screens with the filename screen\_TIMESTAMP.mp4 (where timestamp is a simple `date +%s` command). You can now upload them over USB or via something like Dropbox.
+
+I took the liberty of uploading an example video.

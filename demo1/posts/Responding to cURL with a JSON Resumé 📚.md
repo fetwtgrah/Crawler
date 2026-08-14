@@ -2,4 +2,45 @@
 
 # 发布时间：Thu Feb 2 2017
 
-Over the past couple of months I’ve received numerous messages asking me how I’ve made this website respond to cURL requests with JSON (a little likeJSON Resumé). If you’re out of the loop, you can eithercurl -L hugo.mdor check out this GIF:It’s super simple to setup — I’ve done it with nginx and with Caddy. All it does is:Check the user agent on incoming requests to the root site (example.site/)If the user agent is cURL, respond with a JSON fileWithnginx:server {listen 80;server_name example.site;root /home/you/www;location / {if ($http_user_agent ~* ^curl) {rewrite ^/$ "/path/to/about.json";break;}}}WithCaddy, it’s even easier:example.site {root /home/you/wwwrewrite {if {>User-Agent} has curlif {path} is /to /path/to/about.json}}Thought this was neat?Tweet me!If you liked this post, you’ll probably enjoy one of my other projects,parrot.live🐦 Trycurl parrot.liveto see it in action!
+Over the past couple of months I’ve received numerous messages asking me how I’ve made this website respond to cURL requests with JSON (a little like [JSON Resumé](https://jsonresume.org)). If you’re out of the loop, you can either `curl -L hugo.md` or check out this GIF:
+
+![](screen-capture.gif)
+
+It’s super simple to setup — I’ve done it with nginx and with Caddy. All it does is:
+
+1. Check the user agent on incoming requests to the root site (`example.site/`)
+2. If the user agent is cURL, respond with a JSON file
+
+With [nginx](https://www.nginx.com):
+
+```
+server {
+  listen 80;
+  server_name example.site;
+  root /home/you/www;
+
+  location / {
+    if ($http_user_agent ~* ^curl) {
+      rewrite ^/$ "/path/to/about.json";
+      break;
+    }
+  }
+}
+```
+
+With [Caddy](https://caddyserver.com), it’s even easier:
+
+```
+example.site {
+    root /home/you/www
+    rewrite {
+        if {>User-Agent} has curl
+        if {path} is /
+        to /path/to/about.json
+    }
+}
+```
+
+Thought this was neat? [Tweet me!](https://twitter.com/hugojmd)
+
+If you liked this post, you’ll probably enjoy one of my other projects, [`parrot.live`](https://github.com/hugomd/parrot.live) 🐦 Try `curl parrot.live` to see it in action!
